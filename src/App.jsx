@@ -907,6 +907,10 @@ function ProfileTab({ state, dispatch, t }) {
           <p style={{ ...F.sm, fontFamily:F.family, color:T.textBody, margin:0, lineHeight:1.7 }}>{t.legalNote}</p>
         </div>
 
+        <p style={{ ...F.sm, fontFamily:F.family, color:T.textGray, textAlign:"center", margin:"0 0 14px", opacity:0.6 }}>
+          {lang==="en" ? "Founder & Developer: Dra. Guilliana Matute" : "Fundadora y Desarrolladora: Dra. Guilliana Matute"}
+        </p>
+
         <button onClick={reset} style={{ ...S.btnPrimary, background:T.bgMuted, color:"#EF4444", boxShadow:"none", border:"1px solid #FECACA", marginBottom:8 }}>
           {t.resetApp}
         </button>
