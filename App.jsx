@@ -1,4 +1,5 @@
 import { useState, useReducer, useEffect } from "react";
+import medicationsData from "./medications.json";
 
 const FONT_LINK = `@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');`;
 
@@ -716,6 +717,107 @@ function SymptomsTab({ state, dispatch, t }) {
 }
 
 // ─── LEARN TAB (Premium) ──────────────────────────────────────────────────────
+// ─── MEDICATIONS SECTION ───────────────────────────────────────────────────────
+function MedicationCard({ med, lang }) {
+  const [open, setOpen] = useState(false);
+  const L = {
+    en: { indication:"What it's for", admin:"How it's given", storage:"Storage", serious:"Call your doctor right away if:", common:"Common side effects", missed:"Missed a dose?", details:"Details", hide:"Hide" },
+    es: { indication:"Para qué se usa", admin:"Cómo se administra", storage:"Almacenamiento", serious:"Llama a tu médico de inmediato si:", common:"Efectos secundarios comunes", missed:"¿Olvidaste una dosis?", details:"Ver detalles", hide:"Ocultar" },
+  }[lang] || {};
+
+  const isPlaceholder = med.status === "placeholder";
+  const indicationText = med.indication ? (med.indication[lang] || med.indication.en) : null;
+
+  return (
+    <div style={S.card}>
+      <div style={{ display:"flex", justifyContent:"space-between", alignItems:"flex-start", gap:10 }}>
+        <div>
+          <p style={{ ...F.h3, fontFamily:F.family, color:T.textHd, margin:"0 0 2px" }}>{med.brandName}</p>
+          <p style={{ ...F.sm, fontFamily:F.family, color:T.textMuted, margin:0 }}>{med.genericName}{med.strength ? ` · ${med.strength}` : ""}</p>
+        </div>
+        {med.category && <Tag label={med.category} color={T.primaryLt} text={T.primary} />}
+      </div>
+
+      {isPlaceholder ? (
+        <p style={{ ...F.sm, fontFamily:F.family, color:T.textGray, marginTop:10, fontStyle:"italic" }}>
+          {lang === "es" ? "Información pendiente de agregar." : "Information pending."}
+        </p>
+      ) : (
+        <>
+          {indicationText && (
+            <p style={{ ...F.body, fontFamily:F.family, color:T.textBody, margin:"10px 0 0", fontSize:13 }}>{indicationText}</p>
+          )}
+
+          <button
+            onClick={() => setOpen(o => !o)}
+            style={{ marginTop:12, background:"transparent", border:"none", padding:0, color:T.primary, fontFamily:F.family, fontWeight:600, fontSize:13, cursor:"pointer" }}
+          >
+            {open ? `− ${L.hide}` : `+ ${L.details}`}
+          </button>
+
+          {open && (
+            <div style={{ marginTop:12, borderTop:`1px solid ${T.primaryLt}`, paddingTop:12, display:"flex", flexDirection:"column", gap:12 }}>
+              {med.administration?.en && (
+                <div>
+                  <p style={{ ...F.label, fontFamily:F.family, color:T.primary, margin:"0 0 6px" }}>{L.admin}</p>
+                  {med.administration.en.map((line,i) => (
+                    <p key={i} style={{ ...F.sm, fontFamily:F.family, color:T.textBody, margin:"0 0 4px" }}>• {line}</p>
+                  ))}
+                </div>
+              )}
+              {med.storage?.en && (
+                <div>
+                  <p style={{ ...F.label, fontFamily:F.family, color:T.primary, margin:"0 0 6px" }}>{L.storage}</p>
+                  {med.storage.en.map((line,i) => (
+                    <p key={i} style={{ ...F.sm, fontFamily:F.family, color:T.textBody, margin:"0 0 4px" }}>• {line}</p>
+                  ))}
+                </div>
+              )}
+              {med.seriousSideEffectsCallDoctor?.en && (
+                <div>
+                  <p style={{ ...F.label, fontFamily:F.family, color:T.rose, margin:"0 0 6px" }}>{L.serious}</p>
+                  {med.seriousSideEffectsCallDoctor.en.map((line,i) => (
+                    <p key={i} style={{ ...F.sm, fontFamily:F.family, color:T.textBody, margin:"0 0 4px" }}>• {line}</p>
+                  ))}
+                </div>
+              )}
+              {med.commonSideEffects?.en && (
+                <div>
+                  <p style={{ ...F.label, fontFamily:F.family, color:T.primary, margin:"0 0 6px" }}>{L.common}</p>
+                  <p style={{ ...F.sm, fontFamily:F.family, color:T.textBody, margin:0 }}>{med.commonSideEffects.en.join(" · ")}</p>
+                </div>
+              )}
+              {med.missedDose?.en && (
+                <div>
+                  <p style={{ ...F.label, fontFamily:F.family, color:T.primary, margin:"0 0 6px" }}>{L.missed}</p>
+                  <p style={{ ...F.sm, fontFamily:F.family, color:T.textBody, margin:0 }}>{med.missedDose.en}</p>
+                </div>
+              )}
+              <p style={{ ...F.sm, fontFamily:F.family, color:T.textGray, margin:0, fontStyle:"italic" }}>
+                {lang === "es"
+                  ? "Esta información es un resumen general y no reemplaza las instrucciones de tu médico o farmacéutico."
+                  : "This is a general summary and does not replace instructions from your doctor or pharmacist."}
+              </p>
+            </div>
+          )}
+        </>
+      )}
+    </div>
+  );
+}
+
+function MedicationsSection({ lang }) {
+  const meds = medicationsData?.medications || [];
+  return (
+    <div>
+      <p style={{ ...F.label, fontFamily:F.family, color:T.textGray, marginBottom:10 }}>
+        {lang === "es" ? "Medicamentos" : "Medications"}
+      </p>
+      {meds.map(med => <MedicationCard key={med.id} med={med} lang={lang} />)}
+    </div>
+  );
+}
+
 function LearnTab({ t, lang }) {
   const GUMROAD_LINK = "https://gigimatute.gumroad.com/l/vela-fertility-premium";
 
@@ -757,6 +859,9 @@ function LearnTab({ t, lang }) {
             </div>
           </div>
         ))}
+
+        {/* Medications */}
+        <MedicationsSection lang={lang} />
 
         {/* Premium CTA */}
         <div style={{ ...S.card, background:`linear-gradient(135deg, #F9E4F7, #F3E8FF)`, border:`2px solid ${T.primary}33` }}>

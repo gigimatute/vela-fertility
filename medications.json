@@ -1,0 +1,578 @@
+{
+  "medications": [
+    {
+      "id": "gonal-f-rff-rediject-900",
+      "brandName": "Gonal-F RFF Rediject Pen",
+      "brandNamesUS": ["Gonal-f", "Gonal-f RFF Rediject", "Gonal-f RFF [DSC]"],
+      "brandNamesCanada": ["Gonal-f", "Gonal-f Pen"],
+      "genericName": "Follitropin alfa",
+      "pronunciation": "foe li TRO pin AL fa",
+      "strength": "900 unit/1.44 mL",
+      "form": "Solution Pen-injector (prefilled)",
+      "appearance": {
+        "clarity": "Clear",
+        "color": "Colorless to slightly yellow"
+      },
+      "category": "Gonadotropin (FSH analog)",
+      "indication": {
+        "en": "Used to help people get pregnant. Used to help make sperm.",
+        "es": "Se utiliza para ayudar a las personas a quedar embarazadas. Se utiliza para ayudar a producir espermatozoides."
+      },
+      "route": "Subcutaneous injection (into the fatty part of the skin)",
+      "administration": {
+        "en": [
+          "Given as a shot into the fatty part of the skin.",
+          "Wash hands before and after use.",
+          "Rotate/move the injection site as directed by the doctor.",
+          "Do not use if the solution is cloudy, leaking, has particles, or has changed color.",
+          "Do not reuse needles or other items; dispose of needles in a sharps container.",
+          "Prefilled pen: if refrigerated, let the drug reach room temperature for at least 30 minutes before use. Do not heat."
+        ]
+      },
+      "storage": {
+        "en": [
+          "Prefilled pen: store in a refrigerator OR at room temperature; do not freeze.",
+          "Keep the cap on the pen when not in use.",
+          "If stored at room temperature, throw away after 3 months unless expiration date comes first.",
+          "After first use, store in a refrigerator or at room temperature; do not freeze.",
+          "Throw away any unused portion after 28 days from first use.",
+          "Protect from light.",
+          "Keep out of reach of children and pets."
+        ]
+      },
+      "contraindicationsAndPrecautions": {
+        "en": [
+          "Allergy to this drug or any component.",
+          "Adrenal gland disease, brain tumor, pituitary gland disease, or thyroid gland disease.",
+          "Females: primary ovarian failure (ovaries no longer make eggs).",
+          "Females: tumor in female organs, enlarged ovaries or ovarian cysts, or unexplained vaginal bleeding.",
+          "Not for use during pregnancy — a pregnancy test confirming NOT pregnant is required before starting.",
+          "Do not breast-feed while taking this drug.",
+          "Males: inability to make sperm or a tumor in male organs."
+        ]
+      },
+      "monitoringWhileOnDrug": {
+        "en": [
+          "Blood work and lab tests as directed by doctor.",
+          "Females: ultrasounds required during treatment.",
+          "May raise chance of multiple pregnancy.",
+          "May raise risk of ovarian hyperstimulation syndrome (OHSS), enlarged ovaries, and ovarian cysts (rarely fatal).",
+          "May raise risk of ovarian torsion.",
+          "May raise risk of ectopic pregnancy.",
+          "Higher rate of miscarriage than natural conception has been observed.",
+          "Repeated use (>1 cycle) may raise risk of ovarian/other sex organ tumors.",
+          "Avoid sex if ovaries become enlarged (risk of cyst rupture) — discuss with doctor.",
+          "Limit strenuous exercise during ovarian stimulation."
+        ]
+      },
+      "seriousSideEffectsCallDoctor": {
+        "en": [
+          "Signs of allergic reaction: rash, hives, itching, swollen/blistered/peeling skin, wheezing, chest/throat tightness, trouble breathing/swallowing/talking, unusual hoarseness, swelling of mouth/face/lips/tongue/throat.",
+          "Breast pain; abnormal heartbeat.",
+          "Blue or gray color of skin, lips, nail beds, fingers, or toes; pale skin.",
+          "Swelling of belly; mood changes.",
+          "Severe lung problems: shortness of breath, other trouble breathing, cough, fever.",
+          "Blood clots: chest/arm/back/neck/jaw pain or pressure, coughing up blood, numbness/weakness on one side, trouble speaking/thinking, change in balance or eyesight, shortness of breath, leg/arm swelling/warmth/pain.",
+          "OHSS: severe stomach pain, vaginal bleeding that is not normal, severe bloating, very upset stomach/vomiting/diarrhea, big weight gain, shortness of breath, change in urine output.",
+          "Males: enlarged breasts."
+        ]
+      },
+      "commonSideEffects": {
+        "en": [
+          "Irritation at injection site",
+          "Acne (pimples)",
+          "Headache",
+          "Upset stomach, stomach pain, or diarrhea",
+          "Gas",
+          "Feeling tired or weak",
+          "Nose or throat irritation / signs of common cold",
+          "Back pain"
+        ]
+      },
+      "missedDose": {
+        "en": "Call your doctor to find out what to do."
+      },
+      "overdose": {
+        "en": "If an overdose is suspected, call poison control or get medical care right away. Be ready to state what was taken, how much, and when."
+      },
+      "reportSideEffects": {
+        "fda": "1-800-332-1088",
+        "url": "https://www.fda.gov/medwatch"
+      },
+      "sourceMetadata": {
+        "sourceType": "Consumer medication information sheet (patient leaflet)",
+        "publisher": "Wolters Kluwer UpToDate, Inc.",
+        "issueDate": "2026-03-18",
+        "databaseEdition": "26.1.3.011",
+        "disclaimer": "Generalized summary; not comprehensive; not a substitute for advice from a healthcare provider. Governed by UpToDate/Wolters Kluwer Terms of Use.",
+        "enteredIntoVelaFertility": "2026-07-27"
+      },
+      "manufacturerSelfInjectionGuide": {
+        "title": "Steps for Self-Injection of GONAL-F RFF Redi-ject — EMD Serono patient guide",
+        "indications": "Ovulation and pregnancy induction in infertile women due to anovulation, or women with multiple follicle development as part of an Assisted Reproductive Technology (ART) program.",
+        "doNotUseIf": [
+          "Allergic to recombinant human FSH or any ingredients listed on the package insert.",
+          "Have primary ovarian failure.",
+          "Have a tumor in your brain, pituitary, or hypothalamus.",
+          "Have a tumor in your female organs, breast, or pituitary/hypothalamus.",
+          "Have abnormal vaginal bleeding of unknown cause, not due to a menstrual period.",
+          "Have ovarian cysts or enlargement not due to polycystic ovary syndrome (PCOS).",
+          "Have a tumor in your ovaries or uterus.",
+          "Are pregnant or think you may be pregnant.",
+          "Have had gonadal failure, or elevated FSH levels indicating primary ovarian failure."
+        ],
+        "boxedRiskInformation": [
+          "Increased risk of miscarriage, multiple pregnancy, and ectopic pregnancy compared to natural conception.",
+          "Risk of ovarian hyperstimulation syndrome (OHSS) — can require hospitalization; in rare cases has caused death.",
+          "OHSS symptoms: stomach bloating or pain, nausea, vomiting, diarrhea, decreased urine output, weight gain, shortness of breath (including blood clots and worsen lung problems), severe ovarian enlargement.",
+          "Pulmonary and vascular complications (including blood clots) can occur, in rare cases fatal.",
+          "Multiple pregnancy increases maternal and fetal/neonatal risks."
+        ],
+        "prepBeforeInjection": [
+          "Remove medicine from the refrigerator ~30 minutes before injecting to let it reach room temperature.",
+          "Gather supplies: one Gonal-F RFF Redi-ject prefilled pen, one disposable needle, one alcohol pad, one sharps container.",
+          "Wash hands with soap and water.",
+          "Peel off the pen cap and needle seal; do not attach the needle if the pen is cracked, liquid is cloudy/discolored, or the needle seal is broken (call your healthcare provider)."
+        ],
+        "settingDoseAndInjectionSite": [
+          "Turn the dose knob until your intended dose shows in the dose display; you can turn the knob backward if you turn past your intended dose.",
+          "Select the injection site and wipe with an alcohol pad.",
+          "Pinch cleaned skin around the injection site with one hand.",
+          "Hold the pen at a 90-degree angle and push the needle into the site.",
+          "Use a slow count of 5 as it will go for 5 seconds, then remove the needle from your skin.",
+          "Dispose of the needle in an FDA-cleared sharps container; do not reuse."
+        ],
+        "creatingADropletBeforeFirstUse": [
+          "Turn the dose knob until display reads 25.",
+          "With needle pointing up, gently tap the reservoir so air bubbles rise to the top.",
+          "Keeping needle up, slowly press the dose knob until a droplet appears at the needle tip.",
+          "Release the dose knob and set the display back to 0 before setting your actual injection dose."
+        ],
+        "storageDetails": {
+          "refrigerated": "Store between 36°F and 46°F (2°C-8°C) until the expiration date.",
+          "roomTemperature": "May be stored at room temperature between 68°F and 77°F (20°C-25°C) for up to 3 months, whichever comes first.",
+          "afterFirstInjection": "Combined injected doses equal to 0 IUs should be stored with the cap on and kept away from light, refrigerated or at room temperature, and thrown away after 28 days from first use.",
+          "travel": "New, unopened pens may be stored in a car if the temperature stays within storage ranges; check with healthcare provider if temperature/timing is uncertain."
+        },
+        "disposalGuidance": [
+          "Use an FDA-cleared sharps disposal container: puncture-resistant, upright and stable during use, leak-resistant, properly labeled to warn of hazardous waste.",
+          "Do not throw loose needles, syringes, or vials in household trash.",
+          "When full, follow local sharps disposal container guidance (see www.fda.gov/safesharpsdisposal)."
+        ],
+        "reportedCommonSideEffects": ["Injection-site reaction (pain, redness, bruising)", "Headache", "Abdominal pain", "Nausea", "OHSS (see boxed risk information)"],
+        "supportContacts": {
+          "fertilityLifeLinesSupport": "1-866-538-7879",
+          "medwatchFDA": "1-800-FDA-1088 (1-800-332-1088) or www.fda.gov/medwatch",
+          "emdSeronoFertilitySite": "EMDSeronoFertility.com"
+        },
+        "manufacturer": "EMD Serono (Merck KGaA, Darmstadt, Germany, or its affiliates)",
+        "guideRevisionDate": "2021-06 (TAO LE / VIKAS BHUSHAN / CONNIE QIU)"
+      }
+    },
+    {
+      "id": "menopur-75",
+      "brandName": "Menopur",
+      "brandNamesUS": ["Menopur"],
+      "brandNamesCanada": ["Menopur"],
+      "genericName": "Menotropins",
+      "pronunciation": "men oh TROE pins",
+      "strength": "75 unit SQ",
+      "form": "Solution, reconstituted",
+      "appearance": {
+        "clarity": "Clear",
+        "color": "Colorless",
+        "other": "Powder or pellet is white to off-white; diluent solution is colorless and clear"
+      },
+      "category": "Gonadotropin (FSH + LH activity / hMG)",
+      "indication": {
+        "en": "Used to help people get pregnant. If given for another reason, talk with your doctor for more information.",
+        "es": "Se utiliza para ayudar a las personas a quedar embarazadas. Si se indicó por otra razón, consulta con tu médico."
+      },
+      "route": "Subcutaneous injection",
+      "administration": {
+        "en": [
+          "Given as a shot; doctor/nurse will teach you how to self-administer if applicable.",
+          "Wash hands before and after use.",
+          "This drug needs to be mixed (reconstituted) before use — follow mixing instructions as told by the doctor.",
+          "Do not use if the solution is cloudy, leaking, has particles, or has changed color.",
+          "Throw away any part left over after the dose is given.",
+          "Do not reuse needles or other items; dispose of needles in a sharps container."
+        ]
+      },
+      "storage": {
+        "en": [
+          "Store powder at room temperature or in a refrigerator.",
+          "Protect powder from light.",
+          "Use right away after mixing.",
+          "Keep out of reach of children and pets."
+        ]
+      },
+      "contraindicationsAndPrecautions": {
+        "en": [
+          "Allergy to this drug or any component.",
+          "Primary ovarian failure (ovaries no longer make eggs).",
+          "Inability to get pregnant due to problems with sex organs.",
+          "Adrenal gland disease, brain tumor, pituitary gland disease, or thyroid gland disease.",
+          "Tumor in female organs, enlarged ovaries or ovarian cysts, or unexplained vaginal bleeding.",
+          "Do not take if pregnant.",
+          "Do not breast-feed while taking this drug."
+        ]
+      },
+      "monitoringWhileOnDrug": {
+        "en": [
+          "Blood work and ultrasounds as directed by doctor.",
+          "May raise chance of multiple pregnancy.",
+          "May raise risk of ectopic pregnancy.",
+          "May raise risk of OHSS, enlarged ovaries, and ovarian cysts that burst (rarely fatal).",
+          "Avoid sex if ovaries become enlarged (risk of cyst rupture) — discuss with doctor.",
+          "May raise risk of ovarian torsion.",
+          "Limit strenuous exercise during ovarian stimulation.",
+          "Higher rate of miscarriage than natural conception has been observed.",
+          "Repeated use (>1 cycle) may raise risk of ovarian/other sex organ tumors.",
+          "May cause harm to an unborn baby if taken during pregnancy — call doctor right away if pregnant or you get pregnant while taking this drug."
+        ]
+      },
+      "seriousSideEffectsCallDoctor": {
+        "en": [
+          "Signs of allergic reaction: rash, hives, itching, swollen/blistered/peeling skin, wheezing, chest/throat tightness, trouble breathing/swallowing/talking, unusual hoarseness, swelling of mouth/face/lips/tongue/throat.",
+          "Breast pain; enlarged breasts.",
+          "OHSS: severe stomach pain or bloating, very upset stomach/vomiting/diarrhea, big weight gain, shortness of breath, change in urine output — can worsen quickly.",
+          "Severe lung problems: shortness of breath, other trouble breathing, cough, fever.",
+          "Blood clots: chest/arm/back/neck/jaw pain or pressure, coughing up blood, numbness/weakness on one side, trouble speaking/thinking, change in balance or eyesight, shortness of breath, leg/arm swelling/warmth/pain."
+        ]
+      },
+      "commonSideEffects": {
+        "en": [
+          "Pain, redness, swelling, or other reaction at injection site",
+          "Upset stomach",
+          "Headache",
+          "Stomach pain or cramps",
+          "Feeling full"
+        ]
+      },
+      "missedDose": {
+        "en": "Call your doctor to find out what to do."
+      },
+      "overdose": {
+        "en": "If an overdose is suspected, call poison control or get medical care right away. Be ready to state what was taken, how much, and when."
+      },
+      "reportSideEffects": {
+        "fda": "1-800-332-1088",
+        "url": "https://www.fda.gov/medwatch"
+      },
+      "sourceMetadata": {
+        "sourceType": "Consumer medication information sheet (patient leaflet)",
+        "publisher": "Wolters Kluwer UpToDate, Inc.",
+        "issueDate": "2026-03-18",
+        "databaseEdition": "26.1.3.011",
+        "disclaimer": "Generalized summary; not comprehensive; not a substitute for advice from a healthcare provider. Governed by UpToDate/Wolters Kluwer Terms of Use.",
+        "enteredIntoVelaFertility": "2026-07-27"
+      },
+      "manufacturerMixingAndInjectionGuide": {
+        "title": "How to Inject Menopur (Menotropins for Injection) — SMP patient guide",
+        "supplies": ["Sharps disposal container", "Syringe", "Menopur vial(s)", "Q-Cap", "0.9% Sodium Chloride, USP vial", "Needle", "Alcohol pads", "Gauze"],
+        "stepOneSetUp": [
+          "Wash hands thoroughly and assemble supplies on a clean surface.",
+          "Inspect the Menopur vial for powder/pellet; gently tap vial if not visible.",
+          "Confirm the 0.9% Sodium Chloride, USP liquid is clear and the Q-Cap package is intact.",
+          "Your healthcare provider will specify which needle type to use."
+        ],
+        "stepTwoMix": [
+          "Remove plastic caps from Menopur and saline vials; wipe tops with alcohol pads and let dry (do not re-touch).",
+          "Open the Q-Cap blister pack without removing the Q-Cap; place saline vial on surface, invert blister pack over it, and push Q-Cap into the vial stopper until it snaps into place; discard blister pack.",
+          "Draw air into the syringe equal to the prescribed saline volume (typically 1 mL), attach syringe to Q-Cap connector, twist clockwise until tight.",
+          "Push air from syringe into the saline vial, then invert vial+syringe and withdraw the prescribed saline amount.",
+          "Separate Q-Cap+syringe from the empty saline vial; discard the saline vial.",
+          "Attach the syringe (with saline) to a new Q-Cap placed on the Menopur powder vial; inject the saline into the powder vial.",
+          "Gently swirl (do not shake) until the Menopur powder is completely dissolved; withdraw all the mixed medicine into the syringe.",
+          "If more than one vial of Menopur is needed, use the already-mixed liquid to dissolve each additional vial (up to 5 more vials) by repeating the mixing steps, per your provider's instructions — more vials mixed together means a more concentrated (less watery) solution.",
+          "Once all vials are mixed and drawn up, remove the syringe from the Q-Cap (twist counterclockwise) and discard the Q-Cap with attached vial.",
+          "Attach a new needle to the syringe by twisting clockwise until tight; do not remove the needle cap until ready to inject."
+        ],
+        "stepThreeInject": [
+          "Select an injection site on the abdomen, 1-2 inches below the navel; alternate sides daily to reduce soreness/irritation.",
+          "Clean the site with an alcohol pad and let it air-dry.",
+          "Remove the needle cap, hold syringe needle-up, tap out air bubbles, and expel air until a small drop of liquid appears at the needle tip (keep needle sterile — don't let it touch anything).",
+          "Pinch a fold of skin, hold the syringe at a 90-degree angle, and quickly insert the needle fully into the skin fold.",
+          "Push the plunger with steady pressure until all fluid is injected.",
+          "Release the skin fold and withdraw the needle straight out.",
+          "If bleeding occurs, apply gentle pressure with gauze (do not rub). If the site becomes sore or red, apply ice for 1 minute, remove for 3 minutes, and repeat 3-4 times if needed.",
+          "Dispose of used needles/syringes immediately in an FDA-cleared sharps container; do not throw loose needles in household trash. Empty vials, packaging, and gauze can go in household trash."
+        ]
+      }
+    },
+    {
+      "id": "ganirelix-acetate-250",
+      "brandName": "Ganirelix Acetate 250 MCG/0.5ML",
+      "brandNamesUS": ["Fyremadel"],
+      "brandNamesCanada": ["Orgalutran"],
+      "genericName": "Ganirelix",
+      "pronunciation": "ga ni REL ix",
+      "strength": "250 mcg/0.5 mL",
+      "form": "Solution, Prefilled Syringe (single use only)",
+      "appearance": {
+        "clarity": "Clear",
+        "color": "Colorless"
+      },
+      "category": "GnRH antagonist",
+      "indication": {
+        "en": "Used to help people get pregnant. If given for another reason, talk with your doctor for more information.",
+        "es": "Se utiliza para ayudar a las personas a quedar embarazadas."
+      },
+      "route": "Subcutaneous injection (right or left side of the belly or thigh)",
+      "administration": {
+        "en": [
+          "Given as a shot into the fatty part of the skin on the right or left side of the belly or thigh.",
+          "Wash hands before use.",
+          "Do not use if the solution is cloudy, leaking, has particles, or has changed color.",
+          "If you see a small air bubble in the device, do not get rid of it.",
+          "Each prefilled syringe is for one use only — do not reuse.",
+          "Throw away needles in a needle/sharps disposal container."
+        ]
+      },
+      "storage": {
+        "en": [
+          "Store at room temperature, protected from light, in a dry place.",
+          "Do not store in a bathroom.",
+          "Keep out of reach of children and pets."
+        ]
+      },
+      "contraindicationsAndPrecautions": {
+        "en": [
+          "Allergy to this drug or any component.",
+          "Do not take if pregnant or may be pregnant.",
+          "Do not breast-feed while taking this drug.",
+          "Latex allergy — tell your doctor (device components may be relevant)."
+        ]
+      },
+      "monitoringWhileOnDrug": {
+        "en": [
+          "Blood work and other lab tests as directed by doctor.",
+          "A pregnancy test will be done to confirm you are NOT pregnant before starting.",
+          "Limit working out while undergoing ovarian stimulation."
+        ]
+      },
+      "seriousSideEffectsCallDoctor": {
+        "en": [
+          "Signs of allergic reaction: rash, hives, itching, swollen/blistered/peeling skin, wheezing, chest/throat tightness, trouble breathing/swallowing/talking, unusual hoarseness, swelling of mouth/face/lips/tongue/throat.",
+          "Very bad vaginal bleeding.",
+          "OHSS: severe stomach pain or bloating, very upset stomach/vomiting/diarrhea, big weight gain, shortness of breath, change in urine output — can worsen quickly."
+        ]
+      },
+      "commonSideEffects": {
+        "en": [
+          "Irritation where the shot is given"
+        ]
+      },
+      "missedDose": {
+        "en": "Call your doctor to find out what to do."
+      },
+      "overdose": {
+        "en": "If an overdose is suspected, call poison control or get medical care right away. Be ready to state what was taken, how much, and when."
+      },
+      "reportSideEffects": {
+        "fda": "1-800-332-1088",
+        "url": "https://www.fda.gov/medwatch"
+      },
+      "sourceMetadata": {
+        "sourceType": "Consumer medication information sheet (patient leaflet)",
+        "publisher": "Wolters Kluwer UpToDate, Inc.",
+        "issueDate": "2026-03-18",
+        "databaseEdition": "26.1.3.011",
+        "disclaimer": "Generalized summary; not comprehensive; not a substitute for advice from a healthcare provider. Governed by UpToDate/Wolters Kluwer Terms of Use.",
+        "enteredIntoVelaFertility": "2026-07-27"
+      }
+    },
+    {
+      "id": "doxycycline-hyclate-100",
+      "brandName": "Doxycycline Hyclate 100 MG Tablet",
+      "brandNamesUS": ["Acticlate", "Adox Pak 2/100", "Adoxa", "Adoxa Pak 1/100", "Adoxa Pak 1/150", "Avidoxy", "Monodox", "Morgidox", "Oraxyl", "TargaDOX", "Vibramycin"],
+      "genericName": "Doxycycline (tablets and capsules)",
+      "pronunciation": "doks i SYE kleen",
+      "strength": "100 mg",
+      "form": "Tablet",
+      "appearance": {
+        "shape": "Round",
+        "color": "Orange",
+        "coating": "Film-coated",
+        "imprint": "WW 112 on one side"
+      },
+      "category": "Tetracycline antibiotic",
+      "indication": {
+        "en": "Used to treat pimples (acne). Used to treat or prevent bacterial infections. Used to prevent malaria. Used to treat swelling of the tissue around the teeth (periodontitis); used with scaling and root planing. May be given for other reasons — talk with the doctor.",
+        "es": "Se utiliza para tratar el acné, para tratar o prevenir infecciones bacterianas, para prevenir la malaria, y para tratar inflamación del tejido alrededor de los dientes (periodontitis)."
+      },
+      "route": "Oral",
+      "administration": {
+        "en": [
+          "Take with or without food.",
+          "For some drugs it does not matter; check with pharmacist about how to take this drug.",
+          "Best to avoid taking at the same time as milk, dairy, or other calcium products (may reduce effectiveness).",
+          "Do not take bismuth (Pepto-Bismol), calcium, iron, magnesium, zinc, multivitamins with minerals, colestipol, cholestyramine, didanosine, or antacids within 2 hours of this drug.",
+          "Take with a full glass of water.",
+          "Do not lie down after taking this drug (ask pharmacist how long to wait) — helps lower chance of throat irritation.",
+          "Keep taking as directed even if you feel well; do not use longer than told."
+        ]
+      },
+      "storage": {
+        "en": [
+          "Store at room temperature, protected from light, in a dry place.",
+          "Do not store in a bathroom.",
+          "Do not take if outdated or if not stored as directed.",
+          "Keep out of reach of children and pets."
+        ]
+      },
+      "contraindicationsAndPrecautions": {
+        "en": [
+          "Allergy to this drug or any component.",
+          "Taking acitretin, isotretinoin, or a penicillin.",
+          "Breast-feeding or planning to breast-feed — may need to avoid.",
+          "Not for use in children younger than 8 years old in most cases (may cause permanent tooth discoloration and affect bone growth) — doctor may still prescribe in some situations.",
+          "May cause harm to unborn baby — call doctor right away if pregnant or become pregnant while taking.",
+          "Hormone-based birth control (pills and others) may not work as well — use an additional method (e.g., condom)."
+        ]
+      },
+      "monitoringWhileOnDrug": {
+        "en": [
+          "Blood work if on this drug for a long time.",
+          "May affect certain lab tests — tell all providers and lab workers you take this drug.",
+          "May cause increased sun sensitivity/sunburn — use sun protection.",
+          "A second infection may occur.",
+          "Tooth color change (yellow-gray-brown) possible in children <8, in utero exposure, and sometimes in adults; may not be reversible.",
+          "Increased pressure in the brain has been reported — usually resolves after stopping, but vision loss has rarely persisted."
+        ]
+      },
+      "seriousSideEffectsCallDoctor": {
+        "en": [
+          "Signs of allergic reaction: rash, hives, itching, swollen/blistered/peeling skin, wheezing, chest/throat tightness, trouble breathing/swallowing/talking, unusual hoarseness, swelling of mouth/face/lips/tongue/throat.",
+          "Signs of liver problems: dark urine, tiredness, decreased appetite, upset stomach/pain, light-colored stools, vomiting, yellow skin or eyes.",
+          "Signs of pancreatitis: very bad stomach pain, very bad back pain, very bad vomiting.",
+          "Chest pain or pressure; fast heartbeat.",
+          "Unable to pass urine or change in urine output.",
+          "Fever, chills, sore throat, unexplained bruising/bleeding, feeling very tired or weak.",
+          "Throat irritation; trouble swallowing.",
+          "Mood changes; muscle or joint pain; fast breathing; flushing.",
+          "Severe dizziness or passing out; change in skin color.",
+          "Vaginal itching or discharge.",
+          "Severe/persistent diarrhea (C. diff-associated diarrhea, CDAD) — can occur during or months after antibiotic use; call doctor for stomach pain, cramps, or very loose/watery/bloody stools. Check with doctor before treating diarrhea yourself.",
+          "Headache or eyesight problems: blurred vision, double vision, or vision loss.",
+          "Severe skin reactions: Stevens-Johnson syndrome (SJS), toxic epidermal necrolysis (TEN) — signs include red/irritated eyes, sores in mouth/throat/nose/eyes/genitals, red/swollen/blistered/peeling skin, fever, chills, body aches, shortness of breath, swollen glands."
+        ]
+      },
+      "commonSideEffects": {
+        "en": [
+          "Diarrhea",
+          "Upset stomach or vomiting",
+          "Decreased appetite"
+        ]
+      },
+      "missedDose": {
+        "en": "Take a missed dose as soon as you think about it. If it is close to the time for your next dose, skip the missed dose and go back to your normal time. Do not take 2 doses at the same time or extra doses."
+      },
+      "overdose": {
+        "en": "If an overdose is suspected, call poison control or get medical care right away. Be ready to state what was taken, how much, and when."
+      },
+      "reportSideEffects": {
+        "fda": "1-800-332-1088",
+        "url": "https://www.fda.gov/medwatch"
+      },
+      "sourceMetadata": {
+        "sourceType": "Consumer medication information sheet (patient leaflet)",
+        "publisher": "Wolters Kluwer UpToDate, Inc.",
+        "issueDate": "2026-03-18",
+        "databaseEdition": "26.1.3.011",
+        "disclaimer": "Generalized summary; not comprehensive; not a substitute for advice from a healthcare provider. Governed by UpToDate/Wolters Kluwer Terms of Use.",
+        "enteredIntoVelaFertility": "2026-07-27"
+      }
+    },
+    {
+      "id": "cabergoline-05",
+      "brandName": "Cabergoline 0.5 MG Tablet",
+      "brandNamesCanada": ["APO-Cabergoline", "Dostinex", "JAMP-Cabergoline"],
+      "genericName": "Cabergoline",
+      "pronunciation": "ca BER goe leen",
+      "strength": "0.5 mg",
+      "form": "Tablet",
+      "appearance": {
+        "shape": "Oval",
+        "color": "White",
+        "coating": "Film-coated, scored",
+        "imprint": "IN G on one side, 118 on the other; flat faced, beveled edge; white to off-white"
+      },
+      "category": "Dopamine agonist",
+      "indication": {
+        "en": "Used to treat health problems where there are high prolactin levels. May be given for other reasons — talk with the doctor.",
+        "es": "Se utiliza para tratar problemas de salud relacionados con niveles altos de prolactina."
+      },
+      "route": "Oral",
+      "administration": {
+        "en": [
+          "Take with or without food.",
+          "Keep taking this drug as directed by your doctor, even if you feel well."
+        ]
+      },
+      "storage": {
+        "en": [
+          "Store at room temperature in a dry place.",
+          "Store in original container.",
+          "Keep out of reach of children and pets."
+        ]
+      },
+      "contraindicationsAndPrecautions": {
+        "en": [
+          "Allergy to this drug or any component.",
+          "Heart valve problems or thickening (fibrosis) in areas like the lungs or heart.",
+          "High blood pressure.",
+          "Taking drugs used for mental or mood problems, migraines, stomach or bowel problems, and others that must not be combined with this drug — confirm with doctor/pharmacist.",
+          "Breast-feeding — do not breast-feed while taking this drug.",
+          "Pregnant or planning to get pregnant — talk with doctor about benefits/risks."
+        ]
+      },
+      "monitoringWhileOnDrug": {
+        "en": [
+          "Blood work and heart function checks as directed by doctor.",
+          "Rise slowly from sitting or lying down and use caution on stairs to lower chance of dizziness/passing out.",
+          "Rarely, thickening (fibrosis) in areas like the lungs or heart has occurred.",
+          "Tell doctor if pregnant or planning to become pregnant."
+        ]
+      },
+      "seriousSideEffectsCallDoctor": {
+        "en": [
+          "Signs of allergic reaction: rash, hives, itching, swollen/blistered/peeling skin, wheezing, chest/throat tightness, trouble breathing/swallowing/talking, unusual hoarseness, swelling of mouth/face/lips/tongue/throat.",
+          "Signs of kidney problems: unable to pass urine, change in urine output, blood in urine, big weight gain.",
+          "Weakness on one side of the body, trouble speaking or thinking, change in balance, drooping on one side of the face, very bad dizziness or passing out — signs of stroke.",
+          "Change in the way you act; strong urges that are hard to control (eating, gambling, sex, or spending money).",
+          "Back pain; stomach pain; seizures.",
+          "Blurred eyesight; chest pain; cough that does not go away.",
+          "Rarely, heart valve problems have occurred — call doctor right away for fast/abnormal heartbeat, shortness of breath, swelling in arms or legs, or big weight gain."
+        ]
+      },
+      "commonSideEffects": {
+        "en": [
+          "Constipation",
+          "Feeling dizzy, tired, or weak",
+          "Headache",
+          "Upset stomach"
+        ]
+      },
+      "missedDose": {
+        "en": "Take a missed dose as soon as you think about it. If it is close to the time for your next dose, skip the missed dose and go back to your normal time. Do not take 2 doses at the same time or extra doses."
+      },
+      "overdose": {
+        "en": "If an overdose is suspected, call poison control or get medical care right away. Be ready to state what was taken, how much, and when."
+      },
+      "reportSideEffects": {
+        "fda": "1-800-332-1088",
+        "url": "https://www.fda.gov/medwatch"
+      },
+      "sourceMetadata": {
+        "sourceType": "Consumer medication information sheet (patient leaflet)",
+        "publisher": "Wolters Kluwer UpToDate, Inc.",
+        "issueDate": "2026-03-18",
+        "databaseEdition": "26.1.3.011",
+        "disclaimer": "Generalized summary; not comprehensive; not a substitute for advice from a healthcare provider. Governed by UpToDate/Wolters Kluwer Terms of Use.",
+        "enteredIntoVelaFertility": "2026-07-27"
+      }
+    }
+  ]
+}
